@@ -1,1 +1,1 @@
-https://www.virustotal.com/gui/file/dc7f2149c482a5f1dd1b5000176b5895c6c1154574b76cfeb8bc242e98bf83e0/detection
+https://www.virustotal.com/gui/file/003f2bf08340d5689adc0900155d4467126a31bf9f7eaab4936f7bf87665f886/detection
